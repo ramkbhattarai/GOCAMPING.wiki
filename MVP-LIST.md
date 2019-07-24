@@ -1,4 +1,4 @@
-MVP List
+
  GOCAMPING is the clone of Hipcamp which is a commercial web application that allows user to book a camping site from their lists and also allows users to host camping sites.
 
 1.About Sign Up, Log In, and Log Out. 
