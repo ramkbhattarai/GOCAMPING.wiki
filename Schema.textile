@@ -6,3 +6,39 @@
 | email           	| string   	| not null, unique, add_index 	|
 | password-digest 	| integer  	| not null, unique            	|
 | session-token   	| integer  	| not null, unique, add_index 	|
+
+
+| booking      	| data type 	| details                          	|
+|--------------	|-----------	|----------------------------------	|
+| id           	| integer   	| not null, primary key            	|
+| site_id      	| integer   	| not null, foreign key, add_index 	|
+| guest_id     	| integer   	| not null, foreign key, add_index 	|
+| guest_number 	| integer   	| not null                         	|
+| check_in     	| date      	| not null                         	|
+| check_out    	| date      	| not null                         	|
+| status       	| string    	| not null                         	|
+
+| camping_site 	| data_type 	| details                          	|
+|--------------	|-----------	|----------------------------------	|
+| id           	| integer   	| not null, primary key            	|
+| title        	| string    	| not null                         	|
+| body         	| text      	| not null                         	|
+| host_id      	| integer   	| not null, foreign key, add_index 	|
+| cost         	| integer   	| not null                         	|
+| lat          	| float     	| not null                         	|
+| log          	| float     	| not null                         	|
+| check_in     	| date      	| not null                         	|
+| check_out    	| date      	| not null                         	|
+| guest_id     	| integer   	| not null, foreign key, add_index 	|
+| campfire     	| boolean   	| not null                         	|
+| wifi         	| boolean   	| not null                         	|
+| toilet       	| boolean   	| not null                         	|
+| shower_room  	| boolean   	| not null                         	|
+
+| reviews   	| data_type 	| details                          	|
+|-----------	|-----------	|----------------------------------	|
+| id        	| integer   	| not null, primary key            	|
+| body      	| text      	| not null                         	|
+| author_id 	| integer   	| not null, foreign key, add_index 	|
+| site_id   	| integer   	| not null, foreign key, add_index 	|
+
