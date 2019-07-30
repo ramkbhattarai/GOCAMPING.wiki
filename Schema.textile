@@ -6,7 +6,11 @@
 | email           	| string   	| not null, unique, add_index 	|
 | password-digest 	| integer  	| not null, unique            	|
 | session-token   	| integer  	| not null, unique, add_index 	|
+| zip-code              | integer       | not null                      |
 
+users has bookings
+users has many sites
+users has many reviews
 
 | booking      	| data type 	| details                          	|
 |--------------	|-----------	|----------------------------------	|
@@ -18,7 +22,10 @@
 | check_out    	| date      	| not null                         	|
 | status       	| string    	| not null                         	|
 
-| camping_site 	| data_type 	| details                          	|
+belongs to user
+belongs to site
+
+| site 	        | data_type 	| details                          	|
 |--------------	|-----------	|----------------------------------	|
 | id           	| integer   	| not null, primary key            	|
 | title        	| string    	| not null                         	|
@@ -35,6 +42,12 @@
 | toilet       	| boolean   	| not null                         	|
 | shower_room  	| boolean   	| not null                         	|
 
+site belongs to host
+site has many guests
+site has many photos
+site has many reviews
+
+
 | reviews   	| data_type 	| details                          	|
 |-----------	|-----------	|----------------------------------	|
 | id        	| integer   	| not null, primary key            	|
@@ -42,3 +55,12 @@
 | author_id 	| integer   	| not null, foreign key, add_index 	|
 | site_id   	| integer   	| not null, foreign key, add_index 	|
 
+review belongs to author
+review belongs to site
+
+| photos   	| data_type 	| details                          	|
+|-----------	|-----------	|----------------------------------	|
+| id        	| integer   	| not null, primary key            	|
+| url      	| string      	| not null                         	|
+| site_id   	| integer   	| not null, foreign key, add_index 	|
+ photos belongs to a site
