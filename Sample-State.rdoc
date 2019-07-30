@@ -54,6 +54,13 @@
           status: "booked"
         }
       }
+    reviews: {
+    1: {
+      id: 1,
+      url: "ayx/urks/ls",
+      site_id: 1
+    }
+  },
   ui: {
     loading: true/false
   },
