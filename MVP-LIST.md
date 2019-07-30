@@ -21,5 +21,8 @@ Reviews (about 2 days)
  * Only users who have booked and been in camping can only write reviews.
 * Users can update and delete their own reviews.
 
-Searches (about 2 days)
+Photos (about 1 day)
+* only sites can have photos
+
+Searches (about 1 day)
  * Users can search for camping sites by location and availability
