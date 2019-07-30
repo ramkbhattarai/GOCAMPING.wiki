@@ -6,13 +6,15 @@
         id: 1,
         firstName: 'basu',
         lastName: 'bhattarai',
-        email: 'basu@gmail.com'
+        email: 'basu@gmail.com',
+        zipcode: 12323
       },
       2: {
         id: 2,
         firstName: 'nani',
         lastName: 'bhattarai',
-        email: "nani@gmail.com"
+        email: "nani@gmail.com",
+        zipcode: 907097
       }
     },
 
