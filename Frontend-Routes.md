@@ -7,3 +7,4 @@
 * /users/user_id
 * /bookings 
 * /reviews
+* /photos
