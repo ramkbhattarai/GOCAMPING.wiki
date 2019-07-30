@@ -17,3 +17,6 @@
 * POST /api/sites/sites_id/reviews -create review of site
 * PATCH /api/reviews/review_id - update or change the review
 * DELETE /api/reviews/review_id - delete review
+
+*POST /api/sites/photos -create photos
+* GET /api/site/photos/photo_id -show photo
