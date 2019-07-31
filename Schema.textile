@@ -18,8 +18,8 @@ users has many reviews
 | site_id      	| integer   	| not null, foreign key, add_index 	|
 | guest_id     	| integer   	| not null, foreign key, add_index 	|
 | guest_number 	| integer   	| not null                         	|
-| check_in     	| date      	| not null                         	|
-| check_out    	| date      	| not null                         	|
+| check_in     	| datetime     	| not null                         	|
+| check_out    	| datetime      	| not null                         	|
 | status       	| string    	| not null                         	|
 
 belongs to user
@@ -34,8 +34,8 @@ belongs to site
 | cost         	| integer   	| not null                         	|
 | lat          	| float     	| not null                         	|
 | log          	| float     	| not null                         	|
-| check_in     	| date      	| not null                         	|
-| check_out    	| date      	| not null                         	|
+| booking_id   	| integer      	| not null, foreign key, add_index     	|
+| review_id    	| integer      	| not null, foreign key, add_index      |
 | guest_id     	| integer   	| not null, foreign key, add_index 	|
 | campfire     	| boolean   	| not null                         	|
 | wifi         	| boolean   	| not null                         	|
