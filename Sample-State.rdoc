@@ -65,9 +65,12 @@
   },
   ui: {
     loading: true/false
+
   },
   errors: {
     login: ["Incorrect username or password"]
+    filter: {..}
+    modal: 
   },
   session: { current_user_id: 1 }
   }
