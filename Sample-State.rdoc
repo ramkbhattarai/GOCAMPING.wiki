@@ -56,7 +56,7 @@
           status: "booked"
         }
       }
-    reviews: {
+    photos: {
     1: {
       id: 1,
       url: "ayx/urks/ls",
